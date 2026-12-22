@@ -1,5 +1,13 @@
 # Own Your Systems community
 
+---
+
+## Why we are here
+
+We are here to **share this time together**. It is a precious resource: let's spend it with care, enjoy it, and build something useful for each of us.
+
+---
+
 This is the place to propose ideas for Own Your Systems apps and to vote on them.
 
 The apps are free and open source. They keep your data on your own devices. The main one in development is Quiet, a calm companion app you use by voice or typing.
@@ -40,7 +48,3 @@ You can write in English or Russian.
 - Be kind and literal. Direct wording is welcome.
 - No diagnosing other people and no medical advice.
 - No advertising.
-
-## Why we are here
-
-> We are here to **share this time together**. It is a precious resource: let's spend it with care, enjoy it, and build something useful for each of us.
