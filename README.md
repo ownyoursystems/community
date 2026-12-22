@@ -29,7 +29,7 @@ A few plain sentences are enough:
 - What gets in the way today.
 - Which app it is about, if you know.
 
-You can write in English or Russian.
+Please write in English.
 
 ## What to expect
 
