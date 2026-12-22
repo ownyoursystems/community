@@ -46,5 +46,4 @@ You can write in English or Russian.
 
 - Zero tolerance for discrimination and aggression in any form.
 - Be kind and literal. Direct wording is welcome.
-- No diagnosing other people and no medical advice.
 - No advertising.
